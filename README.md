@@ -1,4 +1,4 @@
-
+# It is my first project of my journey
 🛡️ Cybersecurity Knight
 Cybersecurity Knight is a beginner-friendly, console-based quiz game developed using C++. It helps players learn basic cybersecurity concepts through an interactive five-level quiz.
 
